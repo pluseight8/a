@@ -1,0 +1,294 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Dogovor · Проверка работ № 2 и 3</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:780px;padding:20px 14px 80px;background:#f5f4fa;color:#241e3d;font:16px/1.45 system-ui}header{background:#33235c;color:white;border-radius:22px;padding:22px}small{color:#655e79}header small{color:#dfd3ff;letter-spacing:2px}h1{margin:8px 0;font-size:27px}h2{font-size:20px;margin-top:24px}button,select{font:inherit;border:0;border-radius:13px;padding:12px;background:#eae5f8;color:#422694;max-width:100%}nav{display:flex;gap:6px;position:sticky;top:0;background:#f5f4fa;padding:12px 0}nav button{flex:1;font-weight:650}button.on{color:white;background:#6645be}details,article{background:white;border-radius:15px;margin:9px 0;padding:14px;box-shadow:0 1px 3px #241e3d10}summary{cursor:pointer;font-weight:600}summary::marker,b{color:#6645be}summary small{display:block;font-weight:400;margin:4px 0 0 18px}.scroll{overflow:auto;margin-top:12px}table{border-collapse:collapse;font-size:14px;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #ece9f4;white-space:nowrap}th{background:#f1eefb;white-space:normal;min-width:94px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}aside{background:#f6eddc;padding:14px;border-radius:12px;margin:12px 0}aside div{background:white;border:1px inset #d6cbb6;padding:6px 9px;margin:3px 0 9px}footer{display:flex;align-items:center;justify-content:space-between}input{width:100%;padding:11px;font:inherit;border:1px solid #d5cdec;border-radius:10px;margin-top:10px}p{margin:8px 0}
+</style><header><small>DOGOVOR  /  БАЗА ДАННЫХ</small><h1>Страхование имущества</h1>Проверка лабораторных работ</header>
+<nav><button onclick="showLab(2)">Работа № 2</button><button onclick="showLab(3)">Работа № 3</button></nav>
+<small>Открой строку, чтобы увидеть данные. Широкие таблицы можно листать вбок.</small>
+<section><h2>Таблицы · № 2 </h2>
+<details><summary>Сведения о клиентах<small>Записей — 5</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Код клиента</th> <th>Фамилия клиента</th> <th>Адрес клиента</th> <th>Инспектор</th> </tr></thead><tbody>
+<tr> <td>101</td> <td>Алексеев А.А.</td> <td>пр. Шолохова, д.8</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>102</td> <td>Иванов И.И.</td> <td>ул. Металлургическая, 1</td> <td>Науменко Ю.С.</td> </tr>
+<tr> <td>103</td> <td>Петрова А.П.</td> <td>пр. Шолохова, 104/6 кв. 2</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>104</td> <td>Сидоров С.К.</td> <td>ул. 14-я линия, д. 14</td> <td>Антипова К.Р.</td> </tr>
+<tr> <td>105</td> <td>Яковлева М.Ф.</td> <td>ул. Сержантова, 12</td> <td>Науменко Ю.Р.</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Наименование имущества<small>Записей — 5</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Код имущества</th> <th>Название имущества</th> </tr></thead><tbody>
+<tr> <td>ГК</td> <td>Городская квартира</td> </tr>
+<tr> <td>ЗД</td> <td>Загородная дача</td> </tr>
+<tr> <td>КП</td> <td>Капитальный гараж</td> </tr>
+<tr> <td>ЛГ</td> <td>Легковой автомобиль</td> </tr>
+<tr> <td>ЧС</td> <td>Домовладение</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Страхование имущества<small>Записей — 9</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Номер</th> <th>Код клиента</th> <th>Наименование имущества</th> <th>Дата начала страховки</th> <th>Страховая сумма</th> <th>Дата окончания страховки</th> <th>Сумма месячного взноса</th> </tr></thead><tbody>
+<tr> <td>0</td> <td>101</td> <td>ЧС</td> <td>01.01.2018</td> <td>180000</td> <td>01.01.2023</td> <td>1667</td> </tr>
+<tr> <td>1</td> <td>101</td> <td>ЗД</td> <td>01.01.2015</td> <td>135000</td> <td>01.01.2025</td> <td>5083</td> </tr>
+<tr> <td>2</td> <td>102</td> <td>ЧС</td> <td>20.06.2015</td> <td>120000</td> <td>20.06.2020</td> <td>1084</td> </tr>
+<tr> <td>3</td> <td>103</td> <td>ЛГ</td> <td>02.08.2018</td> <td>150000</td> <td>02.08.2022</td> <td>1694</td> </tr>
+<tr> <td>4</td> <td>103</td> <td>ГК</td> <td>10.11.2018</td> <td>123000</td> <td>10.11.2019</td> <td>1479</td> </tr>
+<tr> <td>5</td> <td>103</td> <td>ЗД</td> <td>10.11.2019</td> <td>130000</td> <td>10.11.2025</td> <td>1313</td> </tr>
+<tr> <td>6</td> <td>104</td> <td>ГК</td> <td>05.05.2019</td> <td>145000</td> <td>05.05.2020</td> <td>1375</td> </tr>
+<tr> <td>7</td> <td>105</td> <td>ЧС</td> <td>12.07.2019</td> <td>190000</td> <td>12.07.2021</td> <td>1750</td> </tr>
+<tr> <td>8</td> <td>105</td> <td>КП</td> <td>23.03.2015</td> <td>20000</td> <td>23.03.2025</td> <td>900</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Связи между таблицами<small>Все договоры связаны с клиентами и имуществом</small></summary>
+<article><b>Наименование имущества</b><br>Код имущества<p>↓ один ко многим</p><b>Страхование имущества</b><br>Наименование имущества</article>
+<article><b>Сведения о клиентах</b><br>Код клиента<p>↓ один ко многим</p><b>Страхование имущества</b><br>Код клиента</article>
+</details>
+</section>
+<section><h2>Таблицы · № 3 </h2>
+<details><summary>Сведения о клиентах<small>Записей — 8</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Код клиента</th> <th>Фамилия клиента</th> <th>Адрес клиента</th> <th>Инспектор</th> </tr></thead><tbody>
+<tr> <td>101</td> <td>Алексеев А.А.</td> <td>пр. Шолохова, д.8</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>102</td> <td>Иванов И.И.</td> <td>ул. Металлургическая, 1</td> <td>Науменко Ю.С.</td> </tr>
+<tr> <td>103</td> <td>Петрова А.П.</td> <td>пр. Шолохова, 104/6 кв. 2</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>104</td> <td>Сидоров С.К.</td> <td>ул. 14-я линия, д. 14</td> <td>Антипова К.Р.</td> </tr>
+<tr> <td>105</td> <td>Яковлева М.Ф.</td> <td>ул. Сержантова, 12</td> <td>Науменко Ю.Р.</td> </tr>
+<tr> <td>106</td> <td>Кузнецов Д.В.</td> <td>ул. Ленина, д. 18</td> <td>Антипова К.Р.</td> </tr>
+<tr> <td>107</td> <td>Смирнова Е.А.</td> <td>ул. Садовая, д. 7</td> <td>Науменко Ю.Р.</td> </tr>
+<tr> <td>108</td> <td>Орлов Н.С.</td> <td>ул. Мира, д. 25</td> <td>Антипова К.Р.</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Наименование имущества<small>Записей — 7</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Код имущества</th> <th>Название имущества</th> </tr></thead><tbody>
+<tr> <td>ГК</td> <td>Городская квартира</td> </tr>
+<tr> <td>ЗД</td> <td>Загородная дача</td> </tr>
+<tr> <td>КП</td> <td>Капитальный гараж</td> </tr>
+<tr> <td>КТ</td> <td>Катер</td> </tr>
+<tr> <td>ЛГ</td> <td>Легковой автомобиль</td> </tr>
+<tr> <td>МЦ</td> <td>Мотоцикл</td> </tr>
+<tr> <td>ЧС</td> <td>Домовладение</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Страхование имущества<small>Записей — 12</small></summary><input placeholder="Поиск по таблице" oninput="filterRows(this)">
+<div class=scroll><table><thead><tr> <th>Номер</th> <th>Код клиента</th> <th>Наименование имущества</th> <th>Дата начала страховки</th> <th>Страховая сумма</th> <th>Дата окончания страховки</th> <th>Сумма месячного взноса</th> </tr></thead><tbody>
+<tr> <td>0</td> <td>101</td> <td>ЧС</td> <td>01.01.2018</td> <td>180000</td> <td>01.01.2023</td> <td>1667</td> </tr>
+<tr> <td>1</td> <td>101</td> <td>ЗД</td> <td>01.01.2015</td> <td>135000</td> <td>01.01.2025</td> <td>5083</td> </tr>
+<tr> <td>2</td> <td>102</td> <td>ЧС</td> <td>20.06.2015</td> <td>120000</td> <td>20.06.2020</td> <td>1084</td> </tr>
+<tr> <td>3</td> <td>103</td> <td>ЛГ</td> <td>02.08.2018</td> <td>150000</td> <td>02.08.2022</td> <td>1694</td> </tr>
+<tr> <td>4</td> <td>103</td> <td>ГК</td> <td>10.11.2018</td> <td>123000</td> <td>10.11.2019</td> <td>1479</td> </tr>
+<tr> <td>5</td> <td>103</td> <td>ЗД</td> <td>10.11.2019</td> <td>130000</td> <td>10.11.2025</td> <td>1313</td> </tr>
+<tr> <td>6</td> <td>104</td> <td>ГК</td> <td>05.05.2019</td> <td>145000</td> <td>05.05.2020</td> <td>1375</td> </tr>
+<tr> <td>7</td> <td>105</td> <td>ЧС</td> <td>12.07.2019</td> <td>190000</td> <td>12.07.2021</td> <td>1750</td> </tr>
+<tr> <td>8</td> <td>105</td> <td>КП</td> <td>23.03.2015</td> <td>20000</td> <td>23.03.2025</td> <td>900</td> </tr>
+<tr> <td>9</td> <td>106</td> <td>МЦ</td> <td>15.04.2021</td> <td>85000</td> <td>15.04.2024</td> <td>950</td> </tr>
+<tr> <td>10</td> <td>107</td> <td>КТ</td> <td>08.06.2022</td> <td>230000</td> <td>08.06.2027</td> <td>2050</td> </tr>
+<tr> <td>11</td> <td>108</td> <td>ГК</td> <td>10.09.2023</td> <td>165000</td> <td>10.09.2028</td> <td>1500</td> </tr>
+</tbody></table></div>
+</details>
+<details><summary>Связи между таблицами<small>Все договоры связаны с клиентами и имуществом</small></summary>
+<article><b>Наименование имущества</b><br>Код имущества<p>↓ один ко многим</p><b>Страхование имущества</b><br>Наименование имущества</article>
+<article><b>Сведения о клиентах</b><br>Код клиента<p>↓ один ко многим</p><b>Страхование имущества</b><br>Код клиента</article>
+</details>
+<h2>Формы</h2><small>Поля из базы в упрощённом виде. Записи можно перелистывать.</small>
+<details class=form><summary>Сведения о клиентах</summary>
+<aside> Код клиента<div>101</div> Фамилия клиента<div>Алексеев А.А.</div> Адрес клиента<div>пр. Шолохова, д.8</div> Инспектор<div>Гаврилова А.К.</div> </aside>
+<aside> Код клиента<div>102</div> Фамилия клиента<div>Иванов И.И.</div> Адрес клиента<div>ул. Металлургическая, 1</div> Инспектор<div>Науменко Ю.С.</div> </aside>
+<aside> Код клиента<div>103</div> Фамилия клиента<div>Петрова А.П.</div> Адрес клиента<div>пр. Шолохова, 104/6 кв. 2</div> Инспектор<div>Гаврилова А.К.</div> </aside>
+<aside> Код клиента<div>104</div> Фамилия клиента<div>Сидоров С.К.</div> Адрес клиента<div>ул. 14-я линия, д. 14</div> Инспектор<div>Антипова К.Р.</div> </aside>
+<aside> Код клиента<div>105</div> Фамилия клиента<div>Яковлева М.Ф.</div> Адрес клиента<div>ул. Сержантова, 12</div> Инспектор<div>Науменко Ю.Р.</div> </aside>
+<aside> Код клиента<div>106</div> Фамилия клиента<div>Кузнецов Д.В.</div> Адрес клиента<div>ул. Ленина, д. 18</div> Инспектор<div>Антипова К.Р.</div> </aside>
+<aside> Код клиента<div>107</div> Фамилия клиента<div>Смирнова Е.А.</div> Адрес клиента<div>ул. Садовая, д. 7</div> Инспектор<div>Науменко Ю.Р.</div> </aside>
+<aside> Код клиента<div>108</div> Фамилия клиента<div>Орлов Н.С.</div> Адрес клиента<div>ул. Мира, д. 25</div> Инспектор<div>Антипова К.Р.</div> </aside>
+<footer><button onclick="turn(this,-1)">← Назад</button><span></span><button onclick="turn(this,1)">Далее →</button></footer></details>
+<details class=form><summary>Страхование имущества</summary>
+<aside> Номер<div>0</div> Код клиента<div>101</div> Наименование имущества<div>ЧС</div> Дата начала страховки<div>01.01.2018</div> Страховая сумма<div>180000</div> Дата окончания страховки<div>01.01.2023</div> Сумма месячного взноса<div>1667</div> </aside>
+<aside> Номер<div>1</div> Код клиента<div>101</div> Наименование имущества<div>ЗД</div> Дата начала страховки<div>01.01.2015</div> Страховая сумма<div>135000</div> Дата окончания страховки<div>01.01.2025</div> Сумма месячного взноса<div>5083</div> </aside>
+<aside> Номер<div>2</div> Код клиента<div>102</div> Наименование имущества<div>ЧС</div> Дата начала страховки<div>20.06.2015</div> Страховая сумма<div>120000</div> Дата окончания страховки<div>20.06.2020</div> Сумма месячного взноса<div>1084</div> </aside>
+<aside> Номер<div>3</div> Код клиента<div>103</div> Наименование имущества<div>ЛГ</div> Дата начала страховки<div>02.08.2018</div> Страховая сумма<div>150000</div> Дата окончания страховки<div>02.08.2022</div> Сумма месячного взноса<div>1694</div> </aside>
+<aside> Номер<div>4</div> Код клиента<div>103</div> Наименование имущества<div>ГК</div> Дата начала страховки<div>10.11.2018</div> Страховая сумма<div>123000</div> Дата окончания страховки<div>10.11.2019</div> Сумма месячного взноса<div>1479</div> </aside>
+<aside> Номер<div>5</div> Код клиента<div>103</div> Наименование имущества<div>ЗД</div> Дата начала страховки<div>10.11.2019</div> Страховая сумма<div>130000</div> Дата окончания страховки<div>10.11.2025</div> Сумма месячного взноса<div>1313</div> </aside>
+<aside> Номер<div>6</div> Код клиента<div>104</div> Наименование имущества<div>ГК</div> Дата начала страховки<div>05.05.2019</div> Страховая сумма<div>145000</div> Дата окончания страховки<div>05.05.2020</div> Сумма месячного взноса<div>1375</div> </aside>
+<aside> Номер<div>7</div> Код клиента<div>105</div> Наименование имущества<div>ЧС</div> Дата начала страховки<div>12.07.2019</div> Страховая сумма<div>190000</div> Дата окончания страховки<div>12.07.2021</div> Сумма месячного взноса<div>1750</div> </aside>
+<aside> Номер<div>8</div> Код клиента<div>105</div> Наименование имущества<div>КП</div> Дата начала страховки<div>23.03.2015</div> Страховая сумма<div>20000</div> Дата окончания страховки<div>23.03.2025</div> Сумма месячного взноса<div>900</div> </aside>
+<aside> Номер<div>9</div> Код клиента<div>106</div> Наименование имущества<div>МЦ</div> Дата начала страховки<div>15.04.2021</div> Страховая сумма<div>85000</div> Дата окончания страховки<div>15.04.2024</div> Сумма месячного взноса<div>950</div> </aside>
+<aside> Номер<div>10</div> Код клиента<div>107</div> Наименование имущества<div>КТ</div> Дата начала страховки<div>08.06.2022</div> Страховая сумма<div>230000</div> Дата окончания страховки<div>08.06.2027</div> Сумма месячного взноса<div>2050</div> </aside>
+<aside> Номер<div>11</div> Код клиента<div>108</div> Наименование имущества<div>ГК</div> Дата начала страховки<div>10.09.2023</div> Страховая сумма<div>165000</div> Дата окончания страховки<div>10.09.2028</div> Сумма месячного взноса<div>1500</div> </aside>
+<footer><button onclick="turn(this,-1)">← Назад</button><span></span><button onclick="turn(this,1)">Далее →</button></footer></details>
+<details class=form><summary>Наименование имущества</summary>
+<aside> Код имущества<div>ГК</div> Название имущества<div>Городская квартира</div> </aside>
+<aside> Код имущества<div>ЗД</div> Название имущества<div>Загородная дача</div> </aside>
+<aside> Код имущества<div>КП</div> Название имущества<div>Капитальный гараж</div> </aside>
+<aside> Код имущества<div>КТ</div> Название имущества<div>Катер</div> </aside>
+<aside> Код имущества<div>ЛГ</div> Название имущества<div>Легковой автомобиль</div> </aside>
+<aside> Код имущества<div>МЦ</div> Название имущества<div>Мотоцикл</div> </aside>
+<aside> Код имущества<div>ЧС</div> Название имущества<div>Домовладение</div> </aside>
+<footer><button onclick="turn(this,-1)">← Назад</button><span></span><button onclick="turn(this,1)">Далее →</button></footer></details>
+<h2>Запросы · 15</h2><small>Результаты рассчитаны в SQLite по данным из Dogovor_3.odb. Для даты использован формат SQLite.</small>
+<details class=query><summary>Запрос1<small>Клиенты, имущество и страховые суммы · строк — 12</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Наименование имущества</th> <th>Страховая сумма</th> </tr></thead><tbody>
+<tr> <td>Алексеев А.А.</td> <td>ЧС</td> <td>180000</td> </tr>
+<tr> <td>Алексеев А.А.</td> <td>ЗД</td> <td>135000</td> </tr>
+<tr> <td>Иванов И.И.</td> <td>ЧС</td> <td>120000</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ЛГ</td> <td>150000</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ГК</td> <td>123000</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ЗД</td> <td>130000</td> </tr>
+<tr> <td>Сидоров С.К.</td> <td>ГК</td> <td>145000</td> </tr>
+<tr> <td>Яковлева М.Ф.</td> <td>ЧС</td> <td>190000</td> </tr>
+<tr> <td>Яковлева М.Ф.</td> <td>КП</td> <td>20000</td> </tr>
+<tr> <td>Кузнецов Д.В.</td> <td>МЦ</td> <td>85000</td> </tr>
+<tr> <td>Смирнова Е.А.</td> <td>КТ</td> <td>230000</td> </tr>
+<tr> <td>Орлов Н.С.</td> <td>ГК</td> <td>165000</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Наименование имущества&quot;, &quot;Страховая сумма&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot; </pre></details></details>
+<details class=query><summary>Запрос 2<small>Легковой автомобиль · строк — 1</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Наименование имущества</th> </tr></thead><tbody>
+<tr> <td>Петрова А.П.</td> <td>ЛГ</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Наименование имущества&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot;
+WHERE &quot;Наименование имущества&quot; = &#x27;ЛГ&#x27; </pre></details></details>
+<details class=query><summary>Запрос 3<small>Договор от 01.01.2015 · строк — 1</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> </tr></thead><tbody>
+<tr> <td>Алексеев А.А.</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot;
+WHERE &quot;Дата начала страховки&quot; = {d &#x27;2015-01-01&#x27;} </pre></details></details>
+<details class=query><summary>Запрос 4<small>Сроки страховок Петровой · строк — 3</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Дата начала страховки</th> <th>Дата окончания страховки</th> </tr></thead><tbody>
+<tr> <td>Петрова А.П.</td> <td>02.08.2018</td> <td>02.08.2022</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>10.11.2018</td> <td>10.11.2019</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>10.11.2019</td> <td>10.11.2025</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Дата начала страховки&quot;, &quot;Дата окончания страховки&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot;
+WHERE &quot;Фамилия клиента&quot; = &#x27;Петрова А.П.&#x27; </pre></details></details>
+<details class=query><summary>Запрос 5<small>Первоначальный взнос · строк — 12</small></summary>
+<p>Отдельного поля для первого взноса нет. Здесь он принят равным месячному.</p>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Наименование имущества</th> <th>Первоначальный взнос</th> </tr></thead><tbody>
+<tr> <td>Алексеев А.А.</td> <td>ЧС</td> <td>1667</td> </tr>
+<tr> <td>Алексеев А.А.</td> <td>ЗД</td> <td>5083</td> </tr>
+<tr> <td>Иванов И.И.</td> <td>ЧС</td> <td>1084</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ЛГ</td> <td>1694</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ГК</td> <td>1479</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>ЗД</td> <td>1313</td> </tr>
+<tr> <td>Сидоров С.К.</td> <td>ГК</td> <td>1375</td> </tr>
+<tr> <td>Яковлева М.Ф.</td> <td>ЧС</td> <td>1750</td> </tr>
+<tr> <td>Яковлева М.Ф.</td> <td>КП</td> <td>900</td> </tr>
+<tr> <td>Кузнецов Д.В.</td> <td>МЦ</td> <td>950</td> </tr>
+<tr> <td>Смирнова Е.А.</td> <td>КТ</td> <td>2050</td> </tr>
+<tr> <td>Орлов Н.С.</td> <td>ГК</td> <td>1500</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Наименование имущества&quot;, &quot;Сумма месячного взноса&quot; AS &quot;Первоначальный взнос&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL1<small>Коды клиентов, имущество и взносы · строк — 12</small></summary>
+<div class=scroll><table><thead><tr> <th>Код клиента</th> <th>Наименование имущества</th> <th>Сумма месячного взноса</th> </tr></thead><tbody>
+<tr> <td>101</td> <td>ЧС</td> <td>1667</td> </tr>
+<tr> <td>101</td> <td>ЗД</td> <td>5083</td> </tr>
+<tr> <td>102</td> <td>ЧС</td> <td>1084</td> </tr>
+<tr> <td>103</td> <td>ЛГ</td> <td>1694</td> </tr>
+<tr> <td>103</td> <td>ГК</td> <td>1479</td> </tr>
+<tr> <td>103</td> <td>ЗД</td> <td>1313</td> </tr>
+<tr> <td>104</td> <td>ГК</td> <td>1375</td> </tr>
+<tr> <td>105</td> <td>ЧС</td> <td>1750</td> </tr>
+<tr> <td>105</td> <td>КП</td> <td>900</td> </tr>
+<tr> <td>106</td> <td>МЦ</td> <td>950</td> </tr>
+<tr> <td>107</td> <td>КТ</td> <td>2050</td> </tr>
+<tr> <td>108</td> <td>ГК</td> <td>1500</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Код клиента&quot;, &quot;Наименование имущества&quot;, &quot;Сумма месячного взноса&quot;
+FROM &quot;Страхование имущества&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL2<small>Клиенты Гавриловой А.К. · строк — 8</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Инспектор</th> </tr></thead><tbody>
+<tr> <td>Алексеев А.А.</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>Иванов И.И.</td> <td>Науменко Ю.С.</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>Гаврилова А.К.</td> </tr>
+<tr> <td>Сидоров С.К.</td> <td>Антипова К.Р.</td> </tr>
+<tr> <td>Яковлева М.Ф.</td> <td>Науменко Ю.Р.</td> </tr>
+<tr> <td>Кузнецов Д.В.</td> <td>Антипова К.Р.</td> </tr>
+<tr> <td>Смирнова Е.А.</td> <td>Науменко Ю.Р.</td> </tr>
+<tr> <td>Орлов Н.С.</td> <td>Антипова К.Р.</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Инспектор&quot;
+FROM &quot;Сведения о клиентах&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL3<small>Коды имущества с повторами · строк — 2</small></summary>
+<div class=scroll><table><thead><tr> <th>Инспектор</th> <th>Фамилия клиента</th> <th>Адрес клиента</th> </tr></thead><tbody>
+<tr> <td>Гаврилова А.К.</td> <td>Алексеев А.А.</td> <td>пр. Шолохова, д.8</td> </tr>
+<tr> <td>Гаврилова А.К.</td> <td>Петрова А.П.</td> <td>пр. Шолохова, 104/6 кв. 2</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Инспектор&quot;, &quot;Фамилия клиента&quot;, &quot;Адрес клиента&quot;
+FROM &quot;Сведения о клиентах&quot;
+WHERE &quot;Инспектор&quot; = &#x27;Гаврилова А.К.&#x27;
+ORDER BY &quot;Фамилия клиента&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL4<small>Коды имущества без повторов · строк — 12</small></summary>
+<div class=scroll><table><thead><tr> <th>Наименование имущества</th> </tr></thead><tbody>
+<tr> <td>ЧС</td> </tr>
+<tr> <td>ЗД</td> </tr>
+<tr> <td>ЧС</td> </tr>
+<tr> <td>ЛГ</td> </tr>
+<tr> <td>ГК</td> </tr>
+<tr> <td>ЗД</td> </tr>
+<tr> <td>ГК</td> </tr>
+<tr> <td>ЧС</td> </tr>
+<tr> <td>КП</td> </tr>
+<tr> <td>МЦ</td> </tr>
+<tr> <td>КТ</td> </tr>
+<tr> <td>ГК</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Наименование имущества&quot;
+FROM &quot;Страхование имущества&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL5<small>Адрес Иванова И.И. · строк — 7</small></summary>
+<div class=scroll><table><thead><tr> <th>Наименование имущества</th> </tr></thead><tbody>
+<tr> <td>ЧС</td> </tr>
+<tr> <td>ЗД</td> </tr>
+<tr> <td>ЛГ</td> </tr>
+<tr> <td>ГК</td> </tr>
+<tr> <td>КП</td> </tr>
+<tr> <td>МЦ</td> </tr>
+<tr> <td>КТ</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT DISTINCT &quot;Наименование имущества&quot;
+FROM &quot;Страхование имущества&quot; </pre></details></details>
+<details class=query><summary>Запрос SQL6<small>Взнос за легковой автомобиль · строк — 1</small></summary>
+<div class=scroll><table><thead><tr> <th>Адрес клиента</th> </tr></thead><tbody>
+<tr> <td>ул. Металлургическая, 1</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Адрес клиента&quot;
+FROM &quot;Сведения о клиентах&quot;
+WHERE &quot;Фамилия клиента&quot; = &#x27;Иванов И.И.&#x27; </pre></details></details>
+<details class=query><summary>Запрос SQL7<small>Клиенты Науменко Ю.С. · строк — 1</small></summary>
+<div class=scroll><table><thead><tr> <th>Сумма месячного взноса</th> </tr></thead><tbody>
+<tr> <td>1694</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Сумма месячного взноса&quot;
+FROM &quot;Страхование имущества&quot;
+WHERE &quot;Наименование имущества&quot; = &#x27;ЛГ&#x27; </pre></details></details>
+<details class=query><summary>Запрос SQL8<small>Сроки страховок Алексеева · строк — 1</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> </tr></thead><tbody>
+<tr> <td>Иванов И.И.</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;
+FROM &quot;Сведения о клиентах&quot;
+WHERE &quot;Инспектор&quot; = &#x27;Науменко Ю.С.&#x27; </pre></details></details>
+<details class=query><summary>Запрос SQL9<small>Месячные взносы Петровой · строк — 2</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Дата начала страховки</th> <th>Дата окончания страховки</th> </tr></thead><tbody>
+<tr> <td>Алексеев А.А.</td> <td>01.01.2018</td> <td>01.01.2023</td> </tr>
+<tr> <td>Алексеев А.А.</td> <td>01.01.2015</td> <td>01.01.2025</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Дата начала страховки&quot;, &quot;Дата окончания страховки&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot;
+WHERE &quot;Фамилия клиента&quot; = &#x27;Алексеев А.А.&#x27; </pre></details></details>
+<details class=query><summary>Запрос SQL10<small>Клиенты и инспекторы · строк — 3</small></summary>
+<div class=scroll><table><thead><tr> <th>Фамилия клиента</th> <th>Сумма месячного взноса</th> </tr></thead><tbody>
+<tr> <td>Петрова А.П.</td> <td>1694</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>1479</td> </tr>
+<tr> <td>Петрова А.П.</td> <td>1313</td> </tr>
+</tbody></table></div>
+<details><summary>Показать SQL</summary><pre> SELECT &quot;Фамилия клиента&quot;, &quot;Сумма месячного взноса&quot;
+FROM &quot;Сведения о клиентах&quot; INNER JOIN &quot;Страхование имущества&quot; ON &quot;Сведения о клиентах&quot;.&quot;Код клиента&quot; = &quot;Страхование имущества&quot;.&quot;Код клиента&quot;
+WHERE &quot;Фамилия клиента&quot; = &#x27;Петрова А.П.&#x27; </pre></details></details>
+</section>
+<p><small>Это копия данных для просмотра. Изменения в файлах ODB здесь не отобразятся. Для проверки работы самих форм нужен LibreOffice Base.</small></p>
+<script>
+function showLab(n){document.querySelectorAll('section').forEach((s,i)=>s.hidden=i+2!==n);document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('on',i+2===n));window.scrollTo(0,0)}
+function filterRows(el){el.parentNode.querySelectorAll('tbody tr').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(el.value.toLowerCase().trim()))}
+function turn(b,d){let f=b.closest('.form'),a=f.querySelectorAll('aside'),i=(Number(f.dataset.i||0)+d+a.length)%a.length;f.dataset.i=i;a.forEach((v,j)=>v.hidden=j!==i);f.querySelector('span').textContent=(i+1)+' из '+a.length}
+document.querySelectorAll('.form').forEach(f=>turn(f,0));showLab(3)
+</script></html>
